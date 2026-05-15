@@ -1,0 +1,35 @@
+{
+  "best_model": "random_forest",
+  "test_roc_auc": 0.8026190476190476,
+  "test_ks": 0.4976190476190476,
+  "test_gini": 0.6052380952380951,
+  "optimal_threshold": 0.3,
+  "optimal_cost": 91.0,
+  "approval_rate_at_optimum": 0.365,
+  "default_rate_in_approved": 0.0547945205479452,
+  "cost_fn": 5.0,
+  "cost_fp": 1.0,
+  "cv_results": {
+    "logistic_regression": {
+      "cv_auc_mean": 0.7639136904761904,
+      "cv_auc_std": 0.052230129014223206,
+      "test_auc": 0.8089285714285714,
+      "test_ks": 0.5547619047619048,
+      "test_gini": 0.6178571428571429
+    },
+    "random_forest": {
+      "cv_auc_mean": 0.7968005952380952,
+      "cv_auc_std": 0.04466743495070111,
+      "test_auc": 0.8026190476190476,
+      "test_ks": 0.4976190476190476,
+      "test_gini": 0.6052380952380951
+    },
+    "gradient_boosting": {
+      "cv_auc_mean": 0.7756324404761905,
+      "cv_auc_std": 0.04181031255188054,
+      "test_auc": 0.8028571428571428,
+      "test_ks": 0.4904761904761905,
+      "test_gini": 0.6057142857142856
+    }
+  }
+}
